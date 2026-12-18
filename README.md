@@ -22,6 +22,7 @@ AI-first EdTech platform with a pedagogical tutor grounded in teacher-validated 
 - **Multi-Agent Systems:** orchestration, tool calling and human-in-the-loop workflows
 - **OSINT and Cybersecurity:** threat intelligence, vulnerability research, reverse engineering tools, Kali Linux and isolated VMs
 - **Network Security Auditing:** WiFi auditing with Wifite and Airgorah, wireless assessment in authorized labs
+- **Proof:** Córtex trust matrix 10/10, 24 validated curriculum chunks, zero personal-data exposure in independent QA
 - **Product Engineering:** EdTech, SaaS and Build in Public
 
 ## Stack
