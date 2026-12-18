@@ -43,7 +43,7 @@ AI-first EdTech platform with a pedagogical tutor grounded in teacher-validated 
 ![Eyes-this-Good](https://img.shields.io/badge/Eyes--this--Good-111827?style=for-the-badge&logo=torbrowser&logoColor=00F0FF)
 ![Wifite](https://img.shields.io/badge/Wifite-7C3AED?style=for-the-badge&logo=wireshark&logoColor=white)
 
-![Airgorah](https://img.shields.io/badge/Airgorah-B91C1C?style=for-the-badge&logo=rust&logoColor=white)
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAP1BMVEUAAAAAAAAAAAABAQEAAAAzCQweBggEAwFxDBOKCxSuDBvBFSRTCxCfChaMGyHlBxu/CBjUDB34Bh6le3oAAAB9sfFGAAAAFXRSTlMHw//Dv////////////////////8CUZ29ZAAABsklEQVR4AX3RCWLdMAgEUHf6ESCBASX3P2sl2+mejHfP86rj+IYv8v04Xvg31AA0xsrr+E8tBFIhXPkHsCioDwP+AA1PyJXOSFqS20/AQh99VxmVco6q6kIPUH36NlYfPuaM0n0Rb8CWzxPZ1Xr1XXf67R0q6b6ePGrmrMwxXPgDSOSNM99iPomIoXyDjH5hlrcNQrzvTWU/eQOudDRCy8rMdbGba58p6m4bmJTjNK+IDl3g7JHqU8EmG9AZC/Sq0qvvoNFVahqD2gIYrrBpINQsNTCoynVGY/ACHGbg07BUB8DMGNUt9kOuR0xaFAT0YKx2xbprzmpYgG3Sddr6voRBZs1m9T6nbHA9fvUMXZKuX5AS1X2/L193UFxhQjOTHgv0Lj5jPHcYD7gXbj09skuFtA04Jj3ggby6cvJpvAHG9KdsompL64zsTSfdQGbY/W2xClezvRVI4AaoLZjETDxdZPXhDEngAmwRJYznKT73hzbA5QFgjapUaq2ZxlwpYuYTD1iRUbkyKmKDzmBQ+w2gae7U7tOeIfsdMJqJurtKW+UF+Abv+CR3/34cL3yR1/EDkBcdcnIxZIQAAAAASUVORK5CYII=" height="28" alt="Airgorah"/> ![Airgorah](https://img.shields.io/badge/Airgorah-B91C1C?style=for-the-badge&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
