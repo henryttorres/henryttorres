@@ -30,31 +30,33 @@ AI-first EdTech platform with a pedagogical tutor grounded in teacher-validated 
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![NVIDIA Nemotron](https://img.shields.io/badge/NVIDIA%20Nemotron-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![OSINT](https://img.shields.io/badge/OSINT-0A192F?style=for-the-badge&logo=search&logoColor=00F0FF)
-![Eyes-this-Good](https://img.shields.io/badge/Eyes--this--Good-0A192F?style=for-the-badge&logo=eye&logoColor=00F0FF)
-![Wifite](https://img.shields.io/badge/Wifite-0A192F?style=for-the-badge&logo=wifi&logoColor=00F0FF)
-![Airgorah](https://img.shields.io/badge/Airgorah-0A192F?style=for-the-badge&logo=wifi&logoColor=00F0FF)
+![OSINT](https://img.shields.io/badge/OSINT-0A66C2?style=for-the-badge&logo=search&logoColor=white)
+![Eyes-this-Good](https://img.shields.io/badge/Eyes--this--Good-111827?style=for-the-badge&logo=eye&logoColor=00F0FF)
+![Wifite](https://img.shields.io/badge/Wifite-7C3AED?style=for-the-badge&logo=wifi&logoColor=white)
+
+![Airgorah](https://img.shields.io/badge/Airgorah-0891B2?style=for-the-badge&logo=wifi&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-
-</div>
-
-<div align="center">
-
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Google ADK](https://img.shields.io/badge/Google%20ADK-4285F4?style=flat-square&logo=google&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+</div>
+
+<div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=henryttorres&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="150"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=henryttorres&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="150"/>
