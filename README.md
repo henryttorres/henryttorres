@@ -38,6 +38,8 @@ AI-first EdTech platform with a pedagogical tutor grounded in teacher-validated 
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![NVIDIA Nemotron](https://img.shields.io/badge/NVIDIA%20Nemotron-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Wifite](https://img.shields.io/badge/Wifite-0A192F?style=for-the-badge&logo=wifi&logoColor=00F0FF)
+![Airgorah](https://img.shields.io/badge/Airgorah-0A192F?style=for-the-badge&logo=wifi&logoColor=00F0FF)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
