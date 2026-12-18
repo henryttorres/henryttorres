@@ -35,6 +35,7 @@ AI-first EdTech platform with a pedagogical tutor grounded in teacher-validated 
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 ![NVIDIA Nemotron](https://img.shields.io/badge/NVIDIA%20Nemotron-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
@@ -52,6 +53,7 @@ AI-first EdTech platform with a pedagogical tutor grounded in teacher-validated 
 ![OSINT](https://img.shields.io/badge/OSINT-0A66C2?style=for-the-badge&logo=duckduckgo&logoColor=white)
 ![Eyes-this-Good](https://img.shields.io/badge/Eyes--this--Good-111827?style=for-the-badge&logo=torbrowser&logoColor=00F0FF)
 ![Wifite](https://img.shields.io/badge/Wifite-7C3AED?style=for-the-badge&logo=wireshark&logoColor=white)
+
 <img src="https://raw.githubusercontent.com/martin-olivier/airgorah/main/crates/gui/icons/app_icon.png" height="28" alt="Airgorah"/> ![Airgorah](https://img.shields.io/badge/Airgorah-B91C1C?style=for-the-badge&logoColor=white)
 
 </div>
