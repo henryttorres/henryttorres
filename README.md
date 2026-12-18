@@ -44,7 +44,13 @@ AI-first EdTech platform with a pedagogical tutor grounded in teacher-validated 
 
 <div align="center">
 
-Node.js · Vite · Prisma · MySQL · Google ADK · REST APIs · Git
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Google ADK](https://img.shields.io/badge/Google%20ADK-4285F4?style=flat-square&logo=google&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-0A192F?style=flat-square&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 <img src="https://github-readme-stats.vercel.app/api?username=henryttorres&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="150"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=henryttorres&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="150"/>
