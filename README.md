@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,100:00F0FF&height=180&section=header&text=Henry%20Torres&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer%20%C2%B7%20Full%20Stack%20Developer%20%C2%B7%20OSINT%20%26%20Cybersecurity&descAlignY=58&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,100:00F0FF&height=180&section=header&text=Henry%20Torres&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer%20-%20Full%20Stack%20Developer%20-%20OSINT%20and%20Cybersecurity&descAlignY=58&descSize=16" width="100%"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=00F0FF&center=true&vCenter=true&width=720&lines=Building+LLM+Agents+and+RAG+Systems;Multi-Agent+Orchestration+with+Guardrails;OSINT%2C+Threat+Intelligence+and+Reverse+Engineering;Shipping+C%C3%B3rtex%2C+AI-first+EdTech)](https://github.com/henryttorres)
 
@@ -104,9 +104,7 @@ AI tutor with Retrieval-Augmented Generation grounded only in validated content,
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=henryttorres&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=henryttorres&theme=tokyo-night&hide_border=true&area=true)](https://github.com/henryttorres)
 
-[![Trophies](https://github-profile-trophy.vercel.app/?username=henryttorres&theme=tokyonight&no-frame=true&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
