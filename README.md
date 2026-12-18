@@ -21,6 +21,7 @@ AI-first EdTech platform with a pedagogical tutor grounded in teacher-validated 
 - **AI Engineering:** LLM, RAG, agents, evaluation and guardrails
 - **Multi-Agent Systems:** orchestration, tool calling and human-in-the-loop workflows
 - **OSINT and Cybersecurity:** threat intelligence, vulnerability research, reverse engineering tools, Kali Linux and isolated VMs
+- **Network Security Auditing:** WiFi auditing with Wifite and Airgorah, wireless assessment in authorized labs
 - **Product Engineering:** EdTech, SaaS and Build in Public
 
 ## Stack
