@@ -39,20 +39,20 @@ AI-first EdTech platform with a pedagogical tutor grounded in teacher-validated 
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![NVIDIA Nemotron](https://img.shields.io/badge/NVIDIA%20Nemotron-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![OSINT](https://img.shields.io/badge/OSINT-0A66C2?style=for-the-badge&logo=duckduckgo&logoColor=white)
-![Eyes-this-Good](https://img.shields.io/badge/Eyes--this--Good-111827?style=for-the-badge&logo=torbrowser&logoColor=00F0FF)
-![Wifite](https://img.shields.io/badge/Wifite-7C3AED?style=for-the-badge&logo=wireshark&logoColor=white)
-
-<img src="https://raw.githubusercontent.com/martin-olivier/airgorah/main/crates/gui/icons/app_icon.png" height="28" alt="Airgorah"/> ![Airgorah](https://img.shields.io/badge/Airgorah-B91C1C?style=for-the-badge&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Google ADK](https://img.shields.io/badge/Google%20ADK-4285F4?style=flat-square&logo=google&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+![OSINT](https://img.shields.io/badge/OSINT-0A66C2?style=for-the-badge&logo=duckduckgo&logoColor=white)
+![Eyes-this-Good](https://img.shields.io/badge/Eyes--this--Good-111827?style=for-the-badge&logo=torbrowser&logoColor=00F0FF)
+![Wifite](https://img.shields.io/badge/Wifite-7C3AED?style=for-the-badge&logo=wireshark&logoColor=white)
+![Airgorah](https://img.shields.io/badge/Airgorah-B91C1C?style=for-the-badge&logo=https%3A%2F%2Fraw.githubusercontent.com%2Fmartin-olivier%2Fairgorah%2Fmain%2Fcrates%2Fgui%2Ficons%2Fapp_icon.png&logoColor=white)
 
 </div>
 
