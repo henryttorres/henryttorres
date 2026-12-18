@@ -52,7 +52,7 @@ AI-first EdTech platform with a pedagogical tutor grounded in teacher-validated 
 ![OSINT](https://img.shields.io/badge/OSINT-0A66C2?style=for-the-badge&logo=duckduckgo&logoColor=white)
 ![Eyes-this-Good](https://img.shields.io/badge/Eyes--this--Good-111827?style=for-the-badge&logo=torbrowser&logoColor=00F0FF)
 ![Wifite](https://img.shields.io/badge/Wifite-7C3AED?style=for-the-badge&logo=wireshark&logoColor=white)
-![Airgorah](https://img.shields.io/badge/Airgorah-B91C1C?style=for-the-badge&logo=https%3A%2F%2Fraw.githubusercontent.com%2Fmartin-olivier%2Fairgorah%2Fmain%2Fcrates%2Fgui%2Ficons%2Fapp_icon.png&logoColor=white)
+<img src="https://raw.githubusercontent.com/martin-olivier/airgorah/main/crates/gui/icons/app_icon.png" height="28" alt="Airgorah"/> ![Airgorah](https://img.shields.io/badge/Airgorah-B91C1C?style=for-the-badge&logoColor=white)
 
 </div>
 
