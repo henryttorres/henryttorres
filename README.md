@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F4858,100:6B8CA3&height=160&section=header&text=Henry%20Torres&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20-%20Full%20Stack%20Developer&descAlignY=60&descSize=15" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,100:00F0FF&height=160&section=header&text=Henry%20Torres&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20-%20Full%20Stack%20Developer&descAlignY=60&descSize=15" width="100%"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=800&color=00F0FF&center=true&vCenter=true&width=680&lines=LLM+Agents+%C2%B7+RAG+Systems+%C2%B7+Multi-Agent+Orchestration;OSINT+%C2%B7+Threat+Intelligence+%C2%B7+Reverse+Engineering;Building+C%C3%B3rtex%2C+AI-first+EdTech)](https://github.com/henryttorres)
 
