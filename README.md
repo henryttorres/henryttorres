@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,100:00F0FF&height=160&section=header&text=Henry%20Torres&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20-%20Full%20Stack%20Developer&descAlignY=60&descSize=15" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A2E,50:F97316,100:0A192F&height=160&section=header&text=Henry%20Torres&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20-%20Full%20Stack%20Developer&descAlignY=60&descSize=15" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=800&color=00F0FF&center=true&vCenter=true&width=680&lines=LLM+Agents+%C2%B7+RAG+Systems+%C2%B7+Multi-Agent+Orchestration;OSINT+%C2%B7+Threat+Intelligence+%C2%B7+Reverse+Engineering;Building+C%C3%B3rtex%2C+AI-first+EdTech)](https://github.com/henryttorres)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=800&color=F97316&center=true&vCenter=true&width=680&lines=LLM+Agents+%C2%B7+RAG+Systems+%C2%B7+Multi-Agent+Orchestration;OSINT+%C2%B7+Threat+Intelligence+%C2%B7+Reverse+Engineering;Building+C%C3%B3rtex%2C+AI-first+EdTech)](https://github.com/henryttorres)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A192F?style=for-the-badge&logo=linkedin&logoColor=00F0FF)](https://www.linkedin.com/in/henrytorresdev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A192F?style=for-the-badge&logo=linkedin&logoColor=F97316)](https://www.linkedin.com/in/henrytorresdev)
 
 </div>
 
@@ -27,18 +27,18 @@ AI-first EdTech platform with a pedagogical tutor grounded in teacher-validated 
 
 <div align="center">
 
-![TypeScript](https://img.shields.io/badge/TypeScript-0A192F?style=for-the-badge&logo=typescript&logoColor=00F0FF)
-![Python](https://img.shields.io/badge/Python-0A192F?style=for-the-badge&logo=python&logoColor=00F0FF)
-![React](https://img.shields.io/badge/React-0A192F?style=for-the-badge&logo=react&logoColor=00F0FF)
-![NestJS](https://img.shields.io/badge/NestJS-0A192F?style=for-the-badge&logo=nestjs&logoColor=00F0FF)
-![Flask](https://img.shields.io/badge/Flask-0A192F?style=for-the-badge&logo=flask&logoColor=00F0FF)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0A192F?style=for-the-badge&logo=postgresql&logoColor=00F0FF)
-![Claude](https://img.shields.io/badge/Claude-0A192F?style=for-the-badge&logo=anthropic&logoColor=00F0FF)
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-0A192F?style=for-the-badge&logo=googlegemini&logoColor=00F0FF)
-![NVIDIA Nemotron](https://img.shields.io/badge/NVIDIA%20Nemotron-0A192F?style=for-the-badge&logo=nvidia&logoColor=00F0FF)
-![Ollama](https://img.shields.io/badge/Ollama-0A192F?style=for-the-badge&logo=ollama&logoColor=00F0FF)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-0A192F?style=for-the-badge&logo=kalilinux&logoColor=00F0FF)
-![n8n](https://img.shields.io/badge/n8n-0A192F?style=for-the-badge&logo=n8n&logoColor=00F0FF)
+![TypeScript](https://img.shields.io/badge/TypeScript-0A192F?style=for-the-badge&logo=typescript&logoColor=F97316)
+![Python](https://img.shields.io/badge/Python-0A192F?style=for-the-badge&logo=python&logoColor=F97316)
+![React](https://img.shields.io/badge/React-0A192F?style=for-the-badge&logo=react&logoColor=F97316)
+![NestJS](https://img.shields.io/badge/NestJS-0A192F?style=for-the-badge&logo=nestjs&logoColor=F97316)
+![Flask](https://img.shields.io/badge/Flask-0A192F?style=for-the-badge&logo=flask&logoColor=F97316)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0A192F?style=for-the-badge&logo=postgresql&logoColor=F97316)
+![Claude](https://img.shields.io/badge/Claude-0A192F?style=for-the-badge&logo=anthropic&logoColor=F97316)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-0A192F?style=for-the-badge&logo=googlegemini&logoColor=F97316)
+![NVIDIA Nemotron](https://img.shields.io/badge/NVIDIA%20Nemotron-0A192F?style=for-the-badge&logo=nvidia&logoColor=F97316)
+![Ollama](https://img.shields.io/badge/Ollama-0A192F?style=for-the-badge&logo=ollama&logoColor=F97316)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-0A192F?style=for-the-badge&logo=kalilinux&logoColor=F97316)
+![n8n](https://img.shields.io/badge/n8n-0A192F?style=for-the-badge&logo=n8n&logoColor=F97316)
 
 </div>
 
